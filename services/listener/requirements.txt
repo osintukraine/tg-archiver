@@ -11,7 +11,7 @@ telethon>=1.45.0
 cryptg>=0.6.0  # Speed up encryption
 
 # Translation services
-deepl>=1.32.0                 # DeepL Pro API (free tier: 500K chars/month)
+deepl>=2.1.0                 # DeepL Pro API (free tier: 500K chars/month)
 deep-translator>=1.11.4       # Google Translate fallback (no API key needed)
 langdetect>=1.0.9             # Language detection
 

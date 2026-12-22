@@ -14,7 +14,7 @@ minio>=7.2.20
 telethon>=1.45.0
 
 # Translation
-deepl>=1.32.0
+deepl>=2.1.0
 deep-translator>=1.11.4  # Google Translate fallback (no API key needed)
 
 # Language detection (lightweight, no ML models)
